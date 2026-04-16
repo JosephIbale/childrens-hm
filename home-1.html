@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Children's Centre</title> 
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+    }
+     body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: white;
+      color: black;
+    }
+    header {
+      background: #2c7a7b;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background: darkcyan;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    
+    
+    input{
+      width: 420px;
+      height: 20px;
+    }
+    button{
+      width: 140px;
+      height: 20px;
+    }
+    .songa{
+      margin-left: 130px;
+      font-size: 20px;
+      font-family: Arial, sans-serif;
+      
+    }
+    .icons{
+            display: flex;
+            gap: 20px;
+            font-size: 20px;
+        }
+        .bi-tiktok{
+            color: black;
+            cursor: pointer;
+            transition: 0.7s;
+        }
+        .bi-tiktok:hover{
+            color:white;
+            transform: scale(1.2);
+        }
+        .bi-whatsapp{
+            color: green;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .bi-whatsapp:hover{
+            color: white;
+            transform: scale(1.6);
+        }
+        .bi-instagram{
+            color: plum;
+            cursor: pointer;
+             transition: 0.2s;
+        }
+        .bi-instagram:hover{
+            color: oldlace;
+            transform: scale(1.6);
+        }
+    footer {
+      background: #285e61;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: white;
+      color: black;
+    }
+    header {
+      background:darkcyan;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: darkcyan;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background: url('images/home.jpg') no-repeat center center;
+      background-size: cover;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+      height: 50vh;
+      opacity: 0.5;
+    }
+    .hero h1 {
+      font-size: 2.5em;    }
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      background: white;
+      padding: 20px;
+    }
+    .stat {
+      text-align: center;
+    }
+    .stat h2 {
+      margin: 0;
+      color: darkcyan;
+    }
+    .programs, .contact {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .programs h2, .contact h2 {
+      color: darkcyan;
+    } 
+    button{
+      width: 180px;
+      height: 5vh;
+      border-radius: 15px;
+      border: none;
+    } 
+    button a{
+      text-decoration: none;
+    }
+    .icons{
+            display: flex;
+            gap: 20px;
+            font-size: 20px;
+        }
+        .bi-tiktok{
+            color: black;
+            cursor: pointer;
+            transition: 0.7s;
+        }
+        .bi-tiktok:hover{
+            color:white;
+            transform: scale(1.2);
+        }
+        .bi-whatsapp{
+            color: green;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .bi-whatsapp:hover{
+            color: white;
+            transform: scale(1.6);
+        }
+        .bi-instagram{
+            color: plum;
+            cursor: pointer;
+             transition: 0.2s;
+        }
+        .bi-instagram:hover{
+            color: oldlace;
+            transform: scale(1.6);
+        }
+    footer {
+      background: darkcyan;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Children's Centre</h1>
+    <p>A Home of Hope and Healing</p>
+  <nav>
+    <a href="home-1.html">Home</a>
+    <a href="about us.html">About Us</a>
+    <a href="programs.html">Programs</a>
+    <a href="donate.html">Donate</a>
+    <a href="contuct us.html">Contact</a>
+    <div class="icons">
+        <i class="bi-tiktok" onclick="openpage(`https://www.tiktok.com/@joeonsomeshii?_r=1&_t=ZS-93xmBPaoS1K`)"></i>
+        <i class="bi-instagram" onclick="openpage(`https://www.instagram.com/malicious_kin?igsh=eDBkY3d3cGc1NXox`)"></i>
+        <i class="bi-whatsapp" onclick="showmessage()"></i>
+  </div>
+  </nav>
+  </header>
+  <section class="hero">
+    <h1>Give a Helping Hand for Children in Need</h1><br>
+    <p>Do more together than you can alone.<br> 
+      <button ><a href="donate.html"> Help now</a></button>
+    </p>
+  </section>
+
+  <section class="stats">
+    <div class="stat">
+      <h2>45</h2>
+      <p>Children under our care</p>
+    </div>
+    <div class="stat">
+      <h2>70+</h2>
+      <p>Volunteers in 2023</p>
+    </div>
+    <div class="stat">
+      <h2>8</h2>
+      <p>Our Staff</p>
+    </div>
+  </section>
+
+  <section class="programs">
+    <h2>Our Approaches</h2>
+    <p>Child Sponsorship | Child Welfare Program | Feeding Program | Child Mentorship</p>
+  </section>
+
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@example.org</p>
+    <p>Phone: 0712345678</p>
+    <p>Location: Soweto Kayole, Nairobi</p>
+    <p>MPESA Buy Goods: 673306</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Developed and Maintained By Your Name</p>
+  </footer>
+  <script>
+        let openpage=(url)=>{
+            window.open(url,"_blank")
+        }
+function showmessage(){
+
+let phone=254717182060;
+let message="welcome to our company";
+let url=('https://wa.me/')+ phone + "?text=" + encodeURIComponent(message);
+                   
+            window.open(url,"_blank")
+           }      
+   </script>        
+</body>
+</html>

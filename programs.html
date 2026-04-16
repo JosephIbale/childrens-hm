@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Children's Centre</title>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: white;
+      color: black;
+    }
+    header {
+      background: darkcyan;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: darkcyan;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background: url('images/pic3.jpg') no-repeat center center;
+      background-size: cover;
+      color: white;
+      text-align: center;
+      padding: 150px;
+      height: 170px;
+      opacity: 0.5;
+    }
+    .hero h1 {
+      font-size: 2.5em;    }
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      background: white;
+      padding: 20px;
+    }
+    .stat {
+      text-align: center;
+    }
+    .stat h2 {
+      margin: 0;
+      color: #2c7a7b;
+    }
+    .programs, .contact {
+      padding: 40px 20px;
+      text-align: center;
+    }
+    .programs h2, .contact h2 {
+      color: #2c7a7b;
+    }
+    .icons{
+            display: flex;
+            gap: 20px;
+            font-size: 20px;
+        }
+        .bi-tiktok{
+            color: black;
+            cursor: pointer;
+            transition: 0.7s;
+        }
+        .bi-tiktok:hover{
+            color:white;
+            transform: scale(1.2);
+        }
+        .bi-whatsapp{
+            color: green;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .bi-whatsapp:hover{
+            color: white;
+            transform: scale(1.6);
+        }
+        .bi-instagram{
+            color: plum;
+            cursor: pointer;
+             transition: 0.2s;
+        }
+        .bi-instagram:hover{
+            color: oldlace;
+            transform: scale(1.6);
+        }
+        .container {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+    .programs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .program {
+      flex: 1 1 300px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    }
+    .program h2 {
+      margin-top: 0;
+      color: #333;
+    }
+    .program p {
+      font-size: 15px;
+      line-height: 1.6;
+    }
+    footer {
+      background: #285e61;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Children's Centre</h1>
+    <p>A Home of Hope and Healing</p>
+  </header>
+
+  <nav>
+    <a href="home-1.html">Home</a>
+    <a href="about us.html">About Us</a>
+    <a href="programs.html">Programs</a>
+    <a href="donate.html">Donate</a>
+    <a href="contuct us.html">Contact</a>
+    <div class="icons">
+        <i class="bi-tiktok" onclick="openpage(`https://www.tiktok.com/@joeonsomeshii?_r=1&_t=ZS-93xmBPaoS1K`)"></i>
+        <i class="bi-instagram" onclick="openpage(`https://www.instagram.com/malicious_kin?igsh=eDBkY3d3cGc1NXox`)"></i>
+        <i class="bi-whatsapp" onclick="showmessage()"></i>
+  </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Give a Helping Hand for Children in Need</h1>
+    <p>Do more together than you can alone. Start helping now!</p>
+  </section>
+
+  <section class="stats">
+    <div class="stat">
+      <h2>45</h2>
+      <p>Children under our care</p>
+    </div>
+    <div class="stat">
+      <h2>70+</h2>
+      <p>Volunteers in 2023</p>
+    </div>
+    <div class="stat">
+      <h2>8</h2>
+      <p>Our Staff</p>
+    </div>
+  </section>
+
+ <div class="container">
+    <div class="programs">
+      <div class="program">
+        <h2> Education Support</h2>
+        <p>We provide school supplies, tutoring, and mentorship to ensure every child has access to quality education and the chance to succeed academically.</p>
+      </div>
+
+      <div class="program">
+        <h2> Nutrition & Care</h2>
+        <p>Daily meals, health checkups, and emotional support are at the heart of our care, helping children grow strong and healthy.</p>
+      </div>
+
+      <div class="program">
+        <h2> Creative Activities</h2>
+        <p>Art, music, and play sessions encourage creativity, self-expression, and joy, building confidence and teamwork among children.</p>
+      </div>
+
+      <div class="program">
+        <h2> Community Outreach</h2>
+        <p>We partner with local organizations and volunteers to raise awareness, provide resources, and strengthen community bonds for lasting impact.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@example.org</p>
+    <p>Phone: 0717182060</p>
+    <p>Location: Soweto Kayole, Nairobi</p>
+  </section><script>
+        let openpage=(url)=>{
+            window.open(url,"_blank")
+        }
+function showmessage(){
+
+let phone=254717182060;
+let message="welcome to our company";
+let url=('https://wa.me/')+ phone + "?text=" + encodeURIComponent(message);
+                   
+            window.open(url,"_blank")
+           }      
+   </script>        
+
+</body>
+</html>

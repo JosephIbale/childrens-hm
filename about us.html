@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Children's Centre</title>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: white;
+      color: black;
+    }
+    header {
+      background:darkcyan;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: darkcyan;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background-size: cover;
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+    }
+    .hero h1 {
+      font-size: 2.5px;    }
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      background: white;
+      padding: 20px;
+    }
+    .stat {
+      text-align: center;
+    }
+     .icons{
+            display: flex;
+            gap: 20px;
+            font-size: 20px;
+        }
+        .bi-tiktok{
+            color: black;
+            cursor: pointer;
+            transition: 0.7s;
+        }
+        .bi-tiktok:hover{
+            color:white;
+            transform: scale(1.2);
+        }
+        .bi-whatsapp{
+            color: green;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .bi-whatsapp:hover{
+            color: white;
+            transform: scale(1.6);
+        }
+        .bi-instagram{
+            color: plum;
+            cursor: pointer;
+             transition: 0.2s;
+        }
+        .bi-instagram:hover{
+            color: oldlace;
+            transform: scale(1.6);
+
+        }
+        .cards {
+      display: flex;
+      gap: 90px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+    .card {
+      width: 300px;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      background:white;
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+    }
+    .card p {
+      padding: 10px;
+      font-size: 14px;
+      color:black;
+    }
+    .stat h2 {
+      margin: 0;
+      color: darkcyan;
+    }
+     .img{
+       border-radius: 20px;
+       margin-left: 30px;
+    }
+    footer {
+      background: darkcyan;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+<section>
+  <header>
+    <h1>Children's Centre</h1>
+    <p>A Home of Hope and Healing</p>
+  </header>
+  <nav>
+    <a href="home-1.html">Home</a>
+    <a href="about us.html">About Us</a>
+    <a href="programs.html">Programs</a>
+    <a href="donate.html">Donate</a>
+    <a href="contuct us.html">Contact</a>
+    <div class="icons">
+        <i class="bi-tiktok" onclick="openpage(`https://www.tiktok.com/@joeonsomeshii?_r=1&_t=ZS-93xmBPaoS1K`)"></i>
+        <i class="bi-instagram" onclick="openpage(`https://www.instagram.com/malicious_kin?igsh=eDBkY3d3cGc1NXox`)"></i>
+        <i class="bi-whatsapp" onclick="showmessage()"></i>
+  </div>
+  </nav>
+  </section>
+  <section style="background: url('images/shelter2.jpg') no-repeat center center; height: 50vh;padding: 10px;opacity: 0.8;">
+<div>
+    <p style="font-size: 19px;color:white; align-items: center;" >
+  
+  </p>
+</div>
+</section>
+ <section class="section">
+    <h2 style=" display: flex; justify-content: center;">Shelter</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="images/shelter.jpg">
+        <p>Safe housing for children with caregivers providing daily support.</p>
+        <div style="margin-left: 20px;">  <i class="bi-whatsapp" onclick="showmessage()"></i></div>
+      </div>
+      <div class="card">
+        <img src="images/shelter2.jpg">
+        <p>Nutritious meals served three times daily to all residents.</p>
+        <div style="margin-left: 20px;">  <i class="bi-whatsapp" onclick="showmessage()"></i></div>
+      </div>
+      <div class="card">
+        <img src="images/shelter3.jpg">
+        <p>Staff includes social workers, teachers, and volunteers ensuring care.</p>
+        <div style="margin-left: 20px;">  <i class="bi-whatsapp" onclick="showmessage()"></i></div>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <h2 style=" display: flex; justify-content: center;">Education</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="images/education.jpg">
+        <p>Holistic education provided up to tertiary level.</p>
+        <div style="margin-left: 20px;">  <i class="bi-whatsapp" onclick="showmessage()"></i></div>
+      </div>
+      <div class="card">
+        <img src="images/school.jpg">
+        <p>Classroom learning builds strong foundations for the future.</p>
+        <div style="margin-left: 20px;">  <i class="bi-whatsapp" onclick="showmessage()"></i></div>
+      </div>
+      <div class="card">
+        <img src="images/education2.jpg">
+        <p>Gifted children receive mentorship to reach their full potential.</p>
+        <div style="margin-left: 20px;">  <i class="bi-whatsapp" onclick="showmessage()"></i></div>
+      </div>
+    </div>
+  </section>
+  <section class="section">
+    <h2 style=" display: flex; justify-content: center;">Medical Health</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="images/medical.jpg">
+        <p>Regular health check-ups ensure early detection of illness.</p>
+        <div style="margin-left: 20px;">  <i class="bi-whatsapp" onclick="showmessage()"></i></div>
+        
+      </div>
+      <div class="card">
+        <img src="images/health.jpg">
+        <p>Dental and therapeutic care provided for overall well-being.</p>
+        <div style="margin-left: 20px;">  <i class="bi-whatsapp" onclick="showmessage()"></i></div>
+      </div>
+      <div class="card">
+        <img src="images/health2.jpg">
+        <p>Medicines and treatment support healthy growth and development.</p>
+        <div style="margin-left: 20px;">  <i class="bi-whatsapp" onclick="showmessage()"></i></div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <section>
+    <p>Need to talk to us?<br>
+         Email: info@bethsaidachildrencentre.co.ke<br>
+
+        Gmail:bethsaidachildrencentre@gmail.com<br>
+
+         Phone: 0713680127/0724061729<br>
+
+         Location: Street Soweto Kayole, Nairobi<br>
+
+                   Our Approaches
+                  Child Sponsorship
+                  Child Welfare Program
+                   Feeding Program
+                  Child Mentorship
+                  About Us
+                   Our Vision & Values
+                  Our History
+                  Our Structure 
+     </p>
+<p>2026 Developed and Maintained By Your Name</p>
+</section>
+  </footer>
+</section>
+<script>
+        let openpage=(url)=>{
+            window.open(url,"_blank")
+        }
+function showmessage(){
+
+let phone=254717182060;
+let message="welcome to our company";
+let url=('https://wa.me/')+ phone + "?text=" + encodeURIComponent(message);
+                   
+            window.open(url,"_blank")
+           }  
+</script>    
+</body>
+</html>
